@@ -1,0 +1,9 @@
+<p>eone works!</p>
+<input type="text" [(ngModel)]="msg">
+
+<p>msg from child: {{data}}</p>
+<button></button>
+<hr>
+<app-etwo [receivemsg]="msg" (event)="receive($event)" />
+<hr> 
+<button (click)="remove()">Logout</button>

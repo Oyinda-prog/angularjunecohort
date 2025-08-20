@@ -1,0 +1,22 @@
+<div>
+    <p>From parent: {{fname}}</p>
+    <div class="shadow col-6 mx-auto">
+<h6>Msg From Child:</h6>
+<input type="text" [(ngModel)]="msg">
+<button class="btn btn-outline-primary" (click)="send()">Send to Parent</button>
+
+    </div>
+</div>
+<div >
+ <form #formone="ngForm" (ngSubmit)="submitform(formone)">
+ <input type="text" [(ngModel)]="firstname" name="fname" #fname="ngModel" minlength="4" class="form-control my-2" required [class.is-valid]="fname.valid && fname.dirty" [class.is-invalid]="fname.invalid && fname.dirty">
+<div *ngIf="fname.invalid">
+  <small class="text-danger" *ngIf="fname?.getError('minlength')">The minimum character is 4</small>
+   <small class="text-danger" *ngIf="fname?.getError('required')">This field is required</small>
+</div>
+ <input type="text" [(ngModel)]="email" name="email">
+ <button  type="submit" class="btn btn-outline-dark">Submit</button>
+
+ </form>
+</div>
+//touched, untouched, pristine ,dirty,valid.invalid 

@@ -1,0 +1,17 @@
+<div class="container">
+    <div class="col-8 mx-auto shadow p-3">
+        <h4 class="text-center text-primary mb-3" >TodoApp</h4>
+    <input type="datetime-local" placeholder="Enter Time" class="form-control my-2 shadow-none" [(ngModel)]="tasktime">
+ <textarea name="" id="" class="form-control my-3 shadow-none" placeholder="Enter Task......" [(ngModel)]="task"></textarea>
+ <button class="btn btn-outline-primary" (click)="createtodo()">Create Todo List</button>
+ <div *ngFor="let todo of todoarray, let i=index" class="shadow p-4 m-5">
+  <p>{{i+1}}</p>
+ <p>Time: {{todo.tasktime}}</p>
+ <p>Task: <i >{{todo.task}}</i></p>
+ <button class="btn btn-outline-danger" (click)="del(i)">Delete</button>
+ <hr>
+ </div>
+    </div>
+
+</div>
+

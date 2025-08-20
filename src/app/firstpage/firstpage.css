@@ -1,0 +1,11 @@
+/* p{
+    background-color: red;
+    color: white;
+} */
+.active{
+border: 10px solid green;
+}
+.inactive{
+border: 10px solid purple;
+box-shadow: 3px 3px 4px pink;
+}

@@ -1,0 +1,31 @@
+<div class="container-fluid">
+   
+    <div class="col-10 mx-auto shadow">
+        <h4 class="text-center text-success">Student Registration Page</h4>
+        <div class="row">
+<div class="col-12 col-lg-6">
+    <div class="bg-success p-4 m-5 text-align text-white">
+  <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Non cupiditate neque doloremque blanditiis tempora quam veritatis voluptatem architecto dolores. Deserunt!</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, perspiciatis?</p>
+    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Non cupiditate neque doloremque blanditiis tempora quam veritatis voluptatem architecto dolores. Deserunt!</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, perspiciatis?</p>
+
+    </div>
+</div>
+<div class="col-12 col-lg-6 text-white">
+  <div class="alert alert-success " *ngIf="msg!=''">{{msg}}</div>
+<div class="p-xl-4 m-5 col-10 shadow">
+    <input type="text" class="form-control my-2 shadow-none" placeholder="Enter First Name" [(ngModel)]="firstname">
+    <input type="text" class="form-control my-2 shadow-none" placeholder="Enter Last Name" [(ngModel)]="lastname">  
+    <input type="text" class="form-control my-2 shadow-none" placeholder="Enter email" [(ngModel)]="email">  
+    <input type="text" class="form-control my-2 shadow-none" placeholder="Enter password" [(ngModel)]="password"> 
+    <button class="btn btn-outline-success" (click)="signup()">Sign up</button> 
+</div>
+</div>
+        </div>
+
+    </div>
+<div *ngFor="let user of arrayuser">
+<p>{{user.fname}}</p>
+</div>
+</div>

@@ -1,0 +1,10 @@
+.flex-container{
+    display: flex;
+    
+}
+.flex-item{
+    width: 50%;
+    border: 2px solid red;
+    /* background-color: green; */
+    /* color: white; */
+}

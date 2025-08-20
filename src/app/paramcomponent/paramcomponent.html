@@ -1,0 +1,27 @@
+<p>param</p>
+<!-- <button (click)="send()">send</button> -->
+ <p>errorpage works!</p>
+<div>
+    <form #formone="ngForm">
+        <input type="text" class="form-control" [(ngModel)]="firstname" #fname="ngModel" minlength="4" [class.is-valid]="fname.valid" [class.is-invalid]="fname.invalid"  name="fname">
+        <p *ngIf="fname.dirty">value changed</p>
+        <p *ngIf="fname.pristine">value not changed</p>
+        <div *ngIf="fname.invalid && fname.touched">
+            <small class="text-danger" *ngIf="fname?.hasError('minlength')">minimum length</small>
+
+        </div>
+        
+        <button class="btn btn-danger" [disabled]="formone.invalid">submit</button>
+    </form>
+     <form [formGroup]="form">
+        <input type="text" class="form-control"formControlName="fname" [class.is-valid]="" [class.is-invalid]="fname.invalid"  name="fname">
+        <p *ngIf="fname.dirty">value changed</p>
+        <p *ngIf="fname.pristine">value not changed</p>
+        <div *ngIf="fname.invalid && fname.touched">
+            <small class="text-danger" *ngIf="fname?.hasError('minlength')">minimum length</small>
+
+        </div>
+        
+        <button class="btn btn-danger" (click)="submit()">submit</button>
+    </form>
+</div>

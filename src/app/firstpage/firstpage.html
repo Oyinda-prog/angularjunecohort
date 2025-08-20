@@ -1,0 +1,11 @@
+<p>firstpage works!</p>
+<img src="images/yadah.jpg" alt="hjj" class="active">
+<p [ngClass]="{'inactive':box===true}">gh</p>
+<div [ngStyle]="{color: this.box}">Im good</div>
+<div [ngStyle]="{'background-color':box?'violet':'green','color':box?'white':'black'}">Lorem, ipsum.</div>
+<div [ngClass]="{'active':box,'inactive':!box}">Lorem, ipsum.</div>
+<p ngClass="{{box?'active':'inactive'}}">{{box?'hello':'Who are you?'}}</p>
+<p [ngStyle]="{backgroundColor: this.color}">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, odit?</p>
+<button (click)="changecolor()">change color</button>
+
+

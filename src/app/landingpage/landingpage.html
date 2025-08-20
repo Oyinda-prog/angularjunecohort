@@ -1,0 +1,11 @@
+<app-navbar/>
+<main>
+    <p>paramcomponent works!</p>
+<div *ngFor="let item of arr,let i=index">
+    <p>{{i+1}}</p>
+   <p>{{item.fname}}</p>
+   <p>{{item.id}}</p>
+   <p>{{i}}</p>
+   <a routerLink="{{item.id}}">find</a>
+</div>
+</main>

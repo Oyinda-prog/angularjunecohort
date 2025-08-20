@@ -1,0 +1,11 @@
+
+<div class="col-8 mx-auto shadow">
+    <h1 class="text-center text-success">List of Cars</h1>
+  <div *ngFor="let item of car" class="p-4 shadow">
+   <p>{{item.name}}</p>
+   <p>{{item.model}}</p>
+   <p>{{item.id}}</p>
+   <a routerLink="{{item.id}}" class="btn btn-outline-success">View Details</a>
+   <hr>
+  </div>
+</div>
